@@ -1,30 +1,25 @@
 {
-  "title": "Cookie Policy | AI Report to Slides",
-  "description": "Understand how browser settings affect cookies and where to find information about the reports you paste.",
+  "title": "Cookie Policy — AI Report to Slides",
+  "description": "Cookie Policy for AI Report to Slides: data practices, commitments, and how to reach the operator.",
   "h1": "Cookie Policy",
-  "heroText": "Cookies are small pieces of information a site can ask your browser to store. If you came here because you paste text or KPI rows for client reporting, the [privacy policy](/privacy/) covers how report content is handled.",
+  "heroText": "This page states the cookie policy for AI Report to Slides. Practices change only after this page is updated.",
   "ctas": [],
   "sections": [
     {
-      "id": "browser-settings",
-      "title": "Manage cookies in your browser",
-      "body": "Use your browser’s site settings to block or remove cookies for this site in each browser profile you use. Clearing cookies may sign you out."
+      "id": "cookies",
+      "title": "Cookies",
+      "body": "This site uses no non-essential cookies, so no consent banner is required. If analytics or advertising cookies are ever introduced, this policy will be updated first and consent collected as described. To learn which pages help visitors, the live site counts page views and clicks in aggregate. These counts use no cookies, no visitor or session identifier and no storage on your device; individual counts are not linked to each other or to you, and browsers that send Do Not Track or Global Privacy Control are not counted."
     },
     {
-      "id": "questions",
-      "title": "Ask about site storage",
-      "body": "If you have a question about a cookie, use the [contact form](/contact/) and include its name and the page where you saw it. Do not send the cookie value."
-    },
-    {
-      "id": "operator",
-      "title": "Who runs this site",
-      "body": "AI Report to Slides is an independent site run by its owner and is not affiliated with the brands it names."
+      "id": "non-affiliation",
+      "title": "Non-Affiliation",
+      "body": "This site is an independent, unofficial reference and is not affiliated with, sponsored by, or endorsed by any product or trademark holder it describes. All trademarks belong to their respective owners."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
     "@type": "WebPage",
     "name": "Cookie Policy",
-    "url": "https://site.example/cookies/"
+    "dateModified": "2026-12-19"
   }
 }

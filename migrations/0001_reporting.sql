@@ -1,0 +1,15 @@
+CREATE TABLE accounts(id TEXT PRIMARY KEY,google_sub TEXT NOT NULL UNIQUE,email TEXT NOT NULL,created_at INTEGER NOT NULL);
+CREATE TABLE sessions(token_hash TEXT PRIMARY KEY,account_id TEXT NOT NULL REFERENCES accounts(id) ON DELETE CASCADE,expires_at INTEGER NOT NULL);
+CREATE INDEX sessions_account ON sessions(account_id);
+CREATE INDEX sessions_expiry ON sessions(expires_at);
+CREATE TABLE oauth_states(state_hash TEXT PRIMARY KEY,browser_hash TEXT NOT NULL,nonce TEXT NOT NULL,pkce_verifier TEXT NOT NULL,return_to TEXT NOT NULL,expires_at INTEGER NOT NULL);
+CREATE INDEX oauth_expiry ON oauth_states(expires_at);
+CREATE TABLE export_permits(id TEXT PRIMARY KEY,account_id TEXT NOT NULL REFERENCES accounts(id) ON DELETE CASCADE,request_id TEXT NOT NULL,ordinal INTEGER NOT NULL CHECK(ordinal BETWEEN 1 AND 10),batch_count INTEGER NOT NULL CHECK(batch_count BETWEEN 1 AND 10),plan TEXT NOT NULL CHECK(plan IN ('weekly','weekly-annual','agency','agency-annual')),month_utc TEXT NOT NULL,created_at INTEGER NOT NULL,expires_at INTEGER NOT NULL,completed_at INTEGER,UNIQUE(account_id,request_id,ordinal),CHECK(ordinal<=batch_count),CHECK(expires_at>created_at),CHECK(completed_at IS NULL OR completed_at<expires_at));
+CREATE INDEX permit_usage ON export_permits(account_id,month_utc,completed_at,expires_at);
+CREATE INDEX permit_cleanup ON export_permits(month_utc);
+CREATE TABLE rate_buckets(bucket_hash TEXT NOT NULL,window_start INTEGER NOT NULL,hits INTEGER NOT NULL DEFAULT 1,expires_at INTEGER NOT NULL,PRIMARY KEY(bucket_hash,window_start));
+CREATE INDEX rate_expiry ON rate_buckets(expires_at);
+CREATE TABLE IF NOT EXISTS shipsite_contact_messages(id TEXT PRIMARY KEY,name TEXT NOT NULL,email TEXT NOT NULL,subject TEXT NOT NULL,message TEXT NOT NULL,created_at INTEGER NOT NULL);
+CREATE INDEX IF NOT EXISTS contact_created ON shipsite_contact_messages(created_at);
+CREATE TABLE IF NOT EXISTS shipsite_events(id TEXT PRIMARY KEY,name TEXT,path TEXT,props TEXT,occurred_at TEXT,sid TEXT);
+CREATE INDEX IF NOT EXISTS events_time ON shipsite_events(occurred_at);

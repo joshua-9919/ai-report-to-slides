@@ -1,144 +1,58 @@
 {
   "title": "AI Report to Slides Pricing",
-  "description": "Choose a plan for an occasional report, a recurring deck for one brand, or weekly delivery across several clients.",
+  "description": "Check what the free report converter includes, from source review to editable PowerPoint exports.",
   "h1": "AI Report to Slides Pricing",
-  "heroText": "Choose a plan for an occasional report, a recurring deck for one brand, or delivery across several clients.",
+  "heroText": "Build and review a report deck for free. Paid subscriptions are not available.",
   "ctas": [
     {
       "label": "Build a free deck",
       "href": "/",
       "primary": false
-    },
-    {
-      "label": "Choose Weekly monthly",
-      "href": "/pricing/",
-      "primary": false,
-      "action": "checkout",
-      "product": "weekly",
-      "provider": "stripe"
-    },
-    {
-      "label": "Choose Weekly yearly",
-      "href": "/pricing/",
-      "primary": false,
-      "action": "checkout",
-      "product": "weekly-annual",
-      "provider": "stripe"
-    },
-    {
-      "label": "Choose Agency monthly",
-      "href": "/pricing/",
-      "primary": false,
-      "action": "checkout",
-      "product": "agency",
-      "provider": "stripe"
-    },
-    {
-      "label": "Choose Agency yearly",
-      "href": "/pricing/",
-      "primary": false,
-      "action": "checkout",
-      "product": "agency-annual",
-      "provider": "stripe"
     }
   ],
   "sections": [
     {
       "id": "plans",
-      "title": "Plans",
-      "body": "Pay by card at hosted checkout.",
+      "title": "Free — $0",
+      "body": "Paste your report and review the slides in your browser before downloading an editable PowerPoint file."
+    },
+    {
+      "id": "comparison",
+      "title": "Upcoming plans",
+      "body": "Only the free converter is available today.",
       "items": [
         {
-          "title": "Free",
-          "body": "$0. Check source values, edit your draft, and download without signing in."
+          "title": "Weekly — Coming soon",
+          "body": "$10 for the first month, then $15/month. Yearly billing: $150/year."
         },
         {
-          "title": "Weekly",
-          "body": "Recommended for one recurring brand. **$10** ~~$15~~. $10 for your first month for new customers, then $15/month. Reuse your brand layout next week."
-        },
-        {
-          "title": "Weekly",
-          "body": "$12.50/month equivalent; billed $150 yearly, save 17%. Keep the same brand layout through the year."
-        },
-        {
-          "title": "Agency",
-          "body": "$25 a month. Prepare several client decks together and keep their branding separate."
-        },
-        {
-          "title": "Agency",
-          "body": "$20.83/month equivalent; billed $250 yearly, save 17%. Plan for multi-client delivery across the year."
+          "title": "Agency — Coming soon",
+          "body": "$25/month or $250/year, billed yearly for the annual plan."
         }
       ]
     },
     {
-      "id": "comparison",
-      "title": "Compare allowances",
-      "body": "Allowances apply to either billing period.",
-      "table": {
-        "columns": [
-          "Allowance",
-          "Free",
-          "Weekly",
-          "Agency"
-        ],
-        "rows": [
-          {
-            "cells": [
-              "Exports per month",
-              "—",
-              "20",
-              "100"
-            ]
-          },
-          {
-            "cells": [
-              "Reports per batch",
-              "1",
-              "1",
-              "10"
-            ]
-          },
-          {
-            "cells": [
-              "Rows per report",
-              "100 recommended",
-              "500 maximum",
-              "2,000 maximum"
-            ]
-          },
-          {
-            "cells": [
-              "Saved brand layouts on this device",
-              "0",
-              "1",
-              "10"
-            ]
-          }
-        ]
-      }
-    },
-    {
       "id": "faq",
-      "title": "Billing questions",
-      "body": "See the [subscription terms](/terms/) for the purchase conditions."
+      "title": "Pricing questions",
+      "body": "See the [terms of service](/terms/) for the conditions of use."
     }
   ],
   "faq": [
     {
-      "question": "When am I charged?",
-      "answer": "Your first charge is due at checkout, where any tax is shown. Your subscription renews on the billing interval you choose unless you cancel. The introductory price applies once; cancelling and buying again does not restore it."
+      "question": "Will I need a payment card?",
+      "answer": "No. The converter does not collect card details."
     },
     {
-      "question": "What counts toward my allowance?",
-      "answer": "Each successfully exported report counts once. Monthly allowances reset on your subscription date each month, including on yearly plans, and unused exports do not carry over."
+      "question": "Does the free version include the file?",
+      "answer": "Yes. Download the deck as a .pptx file from the review screen."
     },
     {
-      "question": "Can I cancel renewal?",
-      "answer": "Yes. Cancel before the renewal date to keep access through the end of the paid period without another charge. You can still edit decks you already downloaded."
+      "question": "Can I use it for client work?",
+      "answer": "Yes, if you have permission to use the report and share the results."
     },
     {
-      "question": "What if a paid feature is not delivered as agreed?",
-      "answer": "You can get a refund if we don't deliver as agreed. See the [refund policy](/refund/) for how to request it."
+      "question": "Can I buy a subscription?",
+      "answer": "No. There are no monthly or yearly plans on sale."
     }
   ],
   "schema": {

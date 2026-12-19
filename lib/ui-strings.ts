@@ -17,7 +17,12 @@
 
 /** Every string the site's code uses, in the primary language. */
 const primary = {
-  // toolStart: "Start",
+  skip:'Skip to content', menu:'Menu', nav:'Main navigation', credit:'Built with ShipSite',
+  paste:'Paste your weekly report or KPI rows', sample:'Metric\tRate\nCTR\t2.50%', hint:'Reports stay in this browser. Download an editable PowerPoint.',
+  prepare:'Prepare review', missing:'Paste a report first', reading:'Reading source lines', linking:'Linking draft values', packing:'Building PowerPoint', cancel:'Cancel',
+  empty:'Paste at least one report note or KPI row.', failed:'Could not build this deck. Try a smaller section of the report.',
+  review:'Review your slides', source:'Source line', column:'Column', original:'Original', changed:'Changed', deleted:'Deleted', added:'Your addition', unchanged:'Matches source', blank:'Empty cell', title:'Deck title', defaultTitle:'Weekly Report',
+  restore:'Restore original', add:'Add a note', remove:'Remove note', note:'Write a note for the deck', back:'Edit source', download:'Download editable PowerPoint', done:'PowerPoint created.', clear:'Clear report', replyEmail:'Reply email', messageBody:'Message', submitContact:'Send message', sendingContact:'Sending…', sentContact:'Your message has been received.', failedContact:'Your message was not saved. Please try again later.', invalidContact:'Please enter your message.', converterLink:'Open AI Report to Slides', again:'Prepare another review', faq:'Frequently asked questions', slides:'slides', oneSlide:'slide', rows:'source rows', large:'For easier review, consider splitting reports longer than 100 rows.', checked:'Reviewed against source', left:'Review changes before download.', none:'Keep at least one value or note to export.' ,
   // toolErrorTooLarge: "This file is over {limit}. Trim it or pick a smaller one.",
 } satisfies Record<string, string>;
 
