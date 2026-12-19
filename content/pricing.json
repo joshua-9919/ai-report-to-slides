@@ -14,12 +14,12 @@
     {
       "id": "plans",
       "title": "Free — $0",
-      "body": "Paste your report and review the slides in your browser before downloading an editable PowerPoint file."
+      "body": "Check figures against the pasted report, edit cells and add notes. Download an editable PowerPoint deck without creating an account."
     },
     {
       "id": "comparison",
       "title": "Upcoming plans",
-      "body": "Only the free converter is available today.",
+      "body": "You can use the free converter now. The prices below are for planned subscriptions only.",
       "items": [
         {
           "title": "Weekly — Coming soon",
@@ -80,34 +80,34 @@
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "When am I charged?",
+            "name": "Will I need a payment card?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Your first charge is due at checkout, where any tax is shown. Your subscription renews on the billing interval you choose unless you cancel. The introductory price applies once; cancelling and buying again does not restore it."
+              "text": "No. The converter does not collect card details."
             }
           },
           {
             "@type": "Question",
-            "name": "What counts toward my allowance?",
+            "name": "Does the free version include the file?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Each successfully exported report counts once. Monthly allowances reset on your subscription date each month, including on yearly plans, and unused exports do not carry over."
+              "text": "Yes. Download the deck as a .pptx file from the review screen."
             }
           },
           {
             "@type": "Question",
-            "name": "Can I cancel renewal?",
+            "name": "Can I use it for client work?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes. Cancel before the renewal date to keep access through the end of the paid period without another charge. You can still edit decks you already downloaded."
+              "text": "Yes, if you have permission to use the report and share the results."
             }
           },
           {
             "@type": "Question",
-            "name": "What if a paid feature is not delivered as agreed?",
+            "name": "Can I buy a subscription?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "You can get a refund if we don't deliver as agreed. See the [refund policy](/refund/) for how to request it."
+              "text": "No. There are no monthly or yearly plans on sale."
             }
           }
         ]

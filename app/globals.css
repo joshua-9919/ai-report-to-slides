@@ -117,3 +117,6 @@ input,textarea,select{background:white;border:2px solid var(--line);padding:14px
 .pricing #comparison ul{list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:20px;padding:0}
 .pricing #comparison li{padding:24px;background:var(--accent-soft);border-radius:14px;line-height:1.6}
 .pricing #comparison strong{display:block;font-size:20px;margin-bottom:10px}
+
+.ss-footer.ss-lines > .ss-container {grid-column:feature;inline-size:100%;max-inline-size:none;margin-inline:0;padding-inline:0}
+.ss-footer-columns,.ss-footer-small {max-inline-size:none;inline-size:100%;margin-inline:0}

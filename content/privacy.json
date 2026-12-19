@@ -8,32 +8,32 @@
     {
       "id": "data-categories",
       "title": "Data Categories",
-      "body": "This site processes the following categories of data: What a visitor gives the tool (files, text, settings) (source: the visitor; purpose: to do the job the visitor asked for; retention: only for the request; not kept after it unless the visitor saves it; processor: the visitor's own browser; legal basis: contract); Account email (source: the visitor, at sign-in; purpose: sign-in, purchases and the receipts and notices that go with them; retention: while the account is open, then deleted on request; processor: the site's sign-in provider; legal basis: contract); Payment details (source: the visitor, at checkout; purpose: to take payment; retention: held by the payment provider, never by this site; processor: the hosted payment provider; legal basis: contract). No personal data beyond what is listed here is collected. To learn which pages help visitors, the live site counts page views and clicks in aggregate. These counts use no cookies, no visitor or session identifier and no storage on your device; individual counts are not linked to each other or to you, and browsers that send Do Not Track or Global Privacy Control are not counted."
+      "body": "Your browser processes the report text, settings and edits you provide to create your deck. This processing fulfils your request under our contract with you. If you send a support request, we collect the message and reply email you enter so we can respond. Do not include confidential report data. For an existing account or subscription, the account email is used for identification, receipts and service notices, and payment details for processing payment under the contract. The free converter requires neither sign-in nor checkout."
     },
     {
       "id": "processors",
       "title": "Processors",
-      "body": "Who processes this data: the visitor's own browser handles What a visitor gives the tool (files, text, settings); the site's sign-in provider handles Account email; the hosted payment provider handles Payment details. No other party receives it."
+      "body": "Your browser handles slide creation. The site operator receives support requests through the contact form. Where applicable, the sign-in provider processes the account email and the hosted payment provider processes payment details. The live site counts page views and clicks in aggregate, without cookies, storage on your device or visitor or session identifiers. Counts are not linked to one another or to you. Browsers sending Do Not Track or Global Privacy Control are excluded."
     },
     {
       "id": "retention",
       "title": "Retention",
-      "body": "How long each kind of data is kept: What a visitor gives the tool (files, text, settings): only for the request; not kept after it unless the visitor saves it; Account email: while the account is open, then deleted on request; Payment details: held by the payment provider, never by this site. When that period ends, the data is deleted."
+      "body": "The converter uses your input only for the task. It keeps no server copy. A downloaded presentation remains on your device until you remove it. Contact messages and reply addresses are stored separately for support. Account email is retained while the account is open, then deleted on request. The payment provider holds payment details, never this site."
     },
     {
       "id": "rights-contact",
-      "title": "Rights/Contact",
-      "body": "You may ask what data relates to you, request corrections, or request deletion. Use the contact options available on this site; the operator responds within a reasonable time."
+      "title": "Rights and contact",
+      "body": "Use the [contact form](/contact/) to ask what data relates to you, request a correction or ask for deletion. The operator responds within a reasonable time."
     },
     {
       "id": "non-affiliation",
       "title": "Non-Affiliation",
-      "body": "This site is an independent, unofficial reference and is not affiliated with, sponsored by, or endorsed by any product or trademark holder it describes. All trademarks belong to their respective owners."
+      "body": "This independent site is not affiliated with, sponsored by or endorsed by the companies whose products it describes. Trademarks belong to their respective owners."
     },
     {
       "id": "your-files",
       "title": "Your Files",
-      "body": "Processing that runs on your device uploads no file. The site records only an anonymous summary of each job (such as its length, format and whether it succeeded), never a file's content or name."
+      "body": "The [report converter](/) does not upload your files. Anonymous job counts can tell us whether an export succeeded, but never include a file name or report contents."
     }
   ],
   "schema": {

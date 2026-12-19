@@ -8,27 +8,27 @@
     {
       "id": "request",
       "title": "Request a refund",
-      "body": "Use the [billing contact form](/contact/) and include your receipt reference, charge date, and what went wrong. Do not share your full card number or password."
+      "body": "The converter is currently free. If you have a previous charge to query, use the [billing contact form](/contact/). Include the receipt reference, charge date and reason for the request. Never send a full card number or password."
     },
     {
       "id": "deck-issues",
       "title": "Describe a deck issue",
-      "body": "Describe what went wrong with the editable slides or editable tables. If a number changed, use made-up values to show the expected difference in percentage points without sharing client data."
+      "body": "Tell us if the problem appeared in the review or only after you opened the downloaded PowerPoint. For a changed figure, use invented values to show the difference without sharing a client report."
     },
     {
       "id": "before-paying",
-      "title": "Check what the plan includes",
-      "body": "Review the [plan features and billing periods](/pricing/) before subscribing. See the [terms of service](/terms/) for the conditions that apply to your subscription."
+      "title": "Check the plan details",
+      "body": "Compare your receipt with the [plan information](/pricing/) and check the [terms of service](/terms/). A monthly payment and a charge for a full year cover different billing periods."
     },
     {
       "id": "operator",
       "title": "Who runs this site",
-      "body": "AI Report to Slides is an independent site run by its owner and is not affiliated with the brands it names."
+      "body": "AI Report to Slides is an independent site run by its owner. It has no affiliation with the brands mentioned here."
     },
     {
       "id": "cancellation",
       "title": "Stop the next renewal",
-      "body": "Cancel before your next billing date to avoid another renewal charge. Cancelling future renewals is separate from requesting a refund for a charge you have already paid."
+      "body": "For an existing subscription, cancel before the next billing date to avoid a renewal charge. A cancellation stops future renewals. It does not request a refund for an earlier payment."
     }
   ],
   "schema": {

@@ -8,24 +8,24 @@
     {
       "id": "conversion",
       "title": "Report or export issues",
-      "body": "Tell us what happened and what you expected. For a wrong value or missing row, include a short example with sensitive data removed; for an export issue, tell us where the file stopped opening or editing as expected."
+      "body": "For a misplaced value, send a short example with invented numbers and the original column separators. Tell us which source line and column you expected to see. For a download issue, name the browser and the app you used to open the .pptx file."
     },
     {
       "id": "other",
       "title": "Other requests",
-      "body": "We can help with the converter, not with interpreting your client's metrics or troubleshooting unrelated PowerPoint files.",
+      "body": "We can help with the converter itself, but can’t interpret client metrics or troubleshoot unrelated presentations.",
       "items": [
         {
           "title": "Feature requests",
-          "body": "Describe the step in your reporting process that you cannot complete today."
+          "body": "Describe the reporting task and the step where you need a different result."
         },
         {
           "title": "Billing",
-          "body": "Include the receipt reference and the email used at checkout, not card details."
+          "body": "If you have a past charge to check, include the receipt reference and billing email. Leave out card details."
         },
         {
           "title": "Privacy",
-          "body": "Tell us what you want to access, correct, or delete, and include the account email if you have one."
+          "body": "Tell us which information you want to access, correct or delete and the email associated with it."
         }
       ]
     }

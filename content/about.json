@@ -7,18 +7,18 @@
   "sections": [
     {
       "id": "method",
-      "title": "How decks are made",
-      "body": "The [report converter](/) reads pasted text and table rows in your browser and turns them into a PowerPoint draft with editable text and tables. See the [privacy policy](/privacy/) for what stays on the device."
+      "title": "How the draft follows your report",
+      "body": "The [report converter](/) uses rules in your browser to recognize rows and columns. Each value points back to its position in the pasted text. You can check a figure in context before exporting editable PowerPoint tables. Read the [privacy policy](/privacy/) for details."
     },
     {
       "id": "scope",
-      "title": "What stays with you",
-      "body": "The tool does not connect to dashboards or schedule delivery. You decide what to report and how to explain a change to the client."
+      "title": "Where your judgment matters",
+      "body": "A change from 2.75% to 2.50% doesn’t explain why a rate fell. You decide what the change means and can add a note before download. The converter doesn’t monitor dashboards or schedule delivery."
     },
     {
       "id": "owner",
       "title": "Who runs it",
-      "body": "AI Report to Slides is an independent site run by its owner and is not affiliated with the brands it names. Use the [contact form](/contact/) to ask about the converter."
+      "body": "AI Report to Slides is an independent, owner-operated site. It is not affiliated with the brands mentioned here. Send questions or examples of a parsing issue through the [contact form](/contact/)."
     }
   ],
   "schema": {
