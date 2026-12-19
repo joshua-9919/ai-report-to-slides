@@ -1,0 +1,40 @@
+{
+  "title": "Refund Policy | AI Report to Slides",
+  "description": "Find out when a charge is refundable, how to stop renewal, and what to include in a billing request.",
+  "h1": "Refund Policy",
+  "heroText": "If we take payment for a feature included in your plan and cannot deliver it, we will refund the charge. This policy does not limit any rights you have under applicable law.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "request",
+      "title": "Request a refund",
+      "body": "Use the [billing contact form](/contact/) and include your receipt reference, charge date, and what went wrong. Do not share your full card number or password."
+    },
+    {
+      "id": "deck-issues",
+      "title": "Describe a deck issue",
+      "body": "Describe what went wrong with the editable slides or editable tables. If a number changed, use made-up values to show the expected difference in percentage points without sharing client data."
+    },
+    {
+      "id": "before-paying",
+      "title": "Check what the plan includes",
+      "body": "Review the [plan features and billing periods](/pricing/) before subscribing. See the [terms of service](/terms/) for the conditions that apply to your subscription."
+    },
+    {
+      "id": "operator",
+      "title": "Who runs this site",
+      "body": "AI Report to Slides is an independent site run by its owner and is not affiliated with the brands it names."
+    },
+    {
+      "id": "cancellation",
+      "title": "Stop the next renewal",
+      "body": "Cancel before your next billing date to avoid another renewal charge. Cancelling future renewals is separate from requesting a refund for a charge you have already paid."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Refund Policy",
+    "url": "https://site.example/refund/"
+  }
+}

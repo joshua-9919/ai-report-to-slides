@@ -1,0 +1,47 @@
+{
+  "title": "AI Report to Slides Terms of Use",
+  "description": "Read the conditions for converting reports, purchasing a subscription, and using your exported decks.",
+  "h1": "Terms of Use",
+  "heroText": "These terms apply when you use AI Report to Slides or buy a subscription.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "use",
+      "title": "Use of the tool",
+      "body": "Only use reports you have permission to process and share. We may suspend access for unlawful use or interference with the service."
+    },
+    {
+      "id": "payments",
+      "title": "Subscriptions and refunds",
+      "body": "Subscriptions renew unless cancelled before renewal; cancelling leaves access in place through the paid period. Review [pricing](/pricing/) before subscribing and see the [refund policy](/refund/) if we fail to deliver as agreed."
+    },
+    {
+      "id": "responsibility",
+      "title": "Review before sharing",
+      "body": "You are responsible for checking draft figures and deciding whether to share a deck. To the extent allowed by law, the tool is provided as is, without warranties, and we are not liable for indirect losses from its use."
+    },
+    {
+      "id": "independence",
+      "title": "Independent service",
+      "body": "AI Report to Slides is not affiliated with or endorsed by the brands it names. See the [privacy policy](/privacy/) for how the service handles data."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://site.example/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Terms",
+        "item": "https://site.example/terms/"
+      }
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "title": "About AI Report to Slides",
+  "description": "Who runs AI Report to Slides, how it prepares decks from existing weekly reports, and what it leaves to you.",
+  "h1": "About AI Report to Slides",
+  "heroText": "AI Report to Slides is for account managers who already have the numbers for a client meeting and need a deck they can check before presenting.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "method",
+      "title": "How decks are made",
+      "body": "The [report converter](/) reads pasted text and table rows in your browser and turns them into a PowerPoint draft with editable text and tables. See the [privacy policy](/privacy/) for what stays on the device."
+    },
+    {
+      "id": "scope",
+      "title": "What stays with you",
+      "body": "The tool does not connect to dashboards or schedule delivery. You decide what to report and how to explain a change to the client."
+    },
+    {
+      "id": "owner",
+      "title": "Who runs it",
+      "body": "AI Report to Slides is an independent site run by its owner and is not affiliated with the brands it names. Use the [contact form](/contact/) to ask about the converter."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://site.example/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "About",
+        "item": "https://site.example/about/"
+      }
+    ]
+  }
+}

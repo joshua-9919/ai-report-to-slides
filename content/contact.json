@@ -1,0 +1,39 @@
+{
+  "title": "Contact AI Report to Slides",
+  "description": "Use the contact form for a report conversion issue, feature request, billing question, or privacy request.",
+  "h1": "Contact AI Report to Slides",
+  "heroText": "Write to us through the form on this page. Include an email where we can reply.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "conversion",
+      "title": "Report or export issues",
+      "body": "Tell us what happened and what you expected. For a wrong value or missing row, include a short example with sensitive data removed; for an export issue, tell us where the file stopped opening or editing as expected."
+    },
+    {
+      "id": "other",
+      "title": "Other requests",
+      "body": "We can help with the converter, not with interpreting your client's metrics or troubleshooting unrelated PowerPoint files.",
+      "items": [
+        {
+          "title": "Feature requests",
+          "body": "Describe the step in your reporting process that you cannot complete today."
+        },
+        {
+          "title": "Billing",
+          "body": "Include the receipt reference and the email used at checkout, not card details."
+        },
+        {
+          "title": "Privacy",
+          "body": "Tell us what you want to access, correct, or delete, and include the account email if you have one."
+        }
+      ]
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "ContactPage",
+    "name": "Contact AI Report to Slides",
+    "url": "https://site.example/contact/"
+  }
+}

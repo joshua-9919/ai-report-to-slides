@@ -1,0 +1,16 @@
+{
+  "name": "AI Report to Slides",
+  "short_name": "AI Report to Slides",
+  "description": "Turn weekly KPI reports into editable PowerPoint slides. Check values against the original text, revise your draft, and export a basic deck without signing in.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#83e5d8",
+  "theme_color": "#83e5d8",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ]
+}

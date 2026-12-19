@@ -1,0 +1,145 @@
+{
+  "title": "Free AI Presentation Maker for Reports | AI Report to Slides",
+  "description": "Use this free AI presentation maker to turn a weekly KPI report into an editable PowerPoint deck. Check figures against your source before downloading.",
+  "h1": "AI Presentation Maker for Weekly Reports",
+  "heroText": "This free AI presentation maker turns a weekly KPI report into editable slides without a sign-in. Start with the report you already have instead of building the deck from a blank slide.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "workflow",
+      "title": "From report to deck",
+      "body": "Bring the weekly metrics you intend to present. The draft follows your input rather than supplying its own explanation for why a metric moved.",
+      "steps": [
+        {
+          "title": "Bring the report text",
+          "body": "Paste text from a weekly update or copy KPI rows from a spreadsheet. Include the headings with the rows so a column such as Previous week is distinguishable from This week. Plain paragraphs, tabs between columns, and quoted comma-separated rows are supported."
+        },
+        {
+          "title": "Review changes against the source",
+          "body": "Follow a draft value back to its source lines. Edits and deletions are flagged, and additions without a source are marked separately. Check the reporting period in the title as well as the figures in the table before sending the deck."
+        },
+        {
+          "title": "Keep editing in PowerPoint",
+          "body": "PowerPoint export produces a .pptx file with native text and editable tables. You can revise a heading or correct a single cell after download without rebuilding a slide around a screenshot."
+        }
+      ]
+    },
+    {
+      "id": "example",
+      "title": "Try a sample row",
+      "body": "For a practice report, paste this example with three columns: Metric,This week,Last week followed on a new line by Conversion rate,2.50%,2.75%. These are sample values, not reported results.",
+      "items": [
+        {
+          "title": "Check the precision",
+          "body": "Keep both decimal places if the weekly comparison is reported to that precision. If you type 2.5% instead, compare it with the original 2.50% before deciding how the draft should read."
+        },
+        {
+          "title": "Keep the comparison clear",
+          "body": "If you add a note about the difference, use percentage points for the subtraction between two rates. Leave it out if the deck is only meant to show each week's rate."
+        },
+        {
+          "title": "Match the source periods",
+          "body": "Use the same reporting window for both columns. The Federal Reserve Board's [weekly balance sheet release](https://www.federalreserve.gov/releases/h41/20261217/) illustrates weekly reporting periods (December 17, 2026 release; read December 19, 2026)."
+        }
+      ]
+    },
+    {
+      "id": "limits",
+      "title": "What to bring",
+      "body": "For the free layout, work on one report at a time; around 100 rows per report is recommended. Split a longer report at a logical section break and repeat its headings in each part.",
+      "items": [
+        {
+          "title": "Unclear rows",
+          "body": "When a line cannot be parsed confidently, it stays as text for you to interpret. Read [how the tool works](/about/) or see [how report data is handled](/privacy/)."
+        },
+        {
+          "title": "Recurring delivery",
+          "body": "If you prepare decks under the same brand each week, see [plans for recurring reports](/pricing/)."
+        }
+      ]
+    },
+    {
+      "id": "start",
+      "title": "Build your report deck",
+      "body": "[Build slides](/#tool)"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Which figures should go in a client update?",
+      "answer": "Start with the figures the client uses to make decisions. Put any context the reader needs beside the relevant metric, such as a change in how conversions were counted."
+    },
+    {
+      "question": "Can I use a spreadsheet formula as a report value?",
+      "answer": "Copy the displayed result rather than the formula so the report states the value you want the reader to see."
+    },
+    {
+      "question": "How should I label a figure that isn't available yet?",
+      "answer": "Use an explicit label such as Pending or Not reported. A zero is a measured value and can give the wrong impression when a figure is missing."
+    },
+    {
+      "question": "How should I label currency figures?",
+      "answer": "Put the currency and scale in the source heading, such as Revenue (USD, thousands). That makes it clear how to read the figures without guessing from their size."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": null,
+    "name": null,
+    "url": null,
+    "applicationCategory": null,
+    "operatingSystem": null,
+    "offers": null,
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "AI Report to Slides",
+        "url": "https://site.example/",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "Web browser",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Which figures should go in a client update?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Start with the figures the client uses to make decisions. Put any context the reader needs beside the relevant metric, such as a change in how conversions were counted."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I use a spreadsheet formula as a report value?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Copy the displayed result rather than the formula so the report states the value you want the reader to see."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How should I label a figure that isn't available yet?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Use an explicit label such as Pending or Not reported. A zero is a measured value and can give the wrong impression when a figure is missing."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How should I label currency figures?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Put the currency and scale in the source heading, such as Revenue (USD, thousands). That makes it clear how to read the figures without guessing from their size."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

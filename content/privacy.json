@@ -1,0 +1,52 @@
+{
+  "title": "AI Report to Slides Privacy Policy",
+  "description": "See how reports stay in your browser and how account and payment information is handled.",
+  "h1": "Privacy Policy",
+  "heroText": "This policy explains what stays in your browser and what is handled separately when you sign in or pay.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "reports",
+      "title": "Reports and files",
+      "body": "Your browser processes pasted reports, settings, and output for the task. We do not upload them or keep a server copy; material you save stays on your device."
+    },
+    {
+      "id": "accounts",
+      "title": "Accounts and payments",
+      "body": "The sign-in provider processes your email for sign-in, purchases, receipts, and notices. Your email stays on record while your account is open and is deleted on request after closure.",
+      "items": [
+        {
+          "title": "Payment details",
+          "body": "The hosted payment provider handles and retains your payment details. AI Report to Slides does not store them."
+        },
+        {
+          "title": "Cookies",
+          "body": "See the [cookie policy](/cookies/) for cookies used for sign-in and checkout."
+        }
+      ]
+    },
+    {
+      "id": "rights",
+      "title": "Your data requests",
+      "body": "Use the [contact form](/contact/) to request access, correction, or deletion of account information. Provide the email associated with the account, not your password or card details."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://site.example/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Privacy",
+        "item": "https://site.example/privacy/"
+      }
+    ]
+  }
+}

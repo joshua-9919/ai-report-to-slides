@@ -1,0 +1,30 @@
+{
+  "title": "Cookie Policy | AI Report to Slides",
+  "description": "Understand how browser settings affect cookies and where to find information about the reports you paste.",
+  "h1": "Cookie Policy",
+  "heroText": "Cookies are small pieces of information a site can ask your browser to store. If you came here because you paste text or KPI rows for client reporting, the [privacy policy](/privacy/) covers how report content is handled.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "browser-settings",
+      "title": "Manage cookies in your browser",
+      "body": "Use your browser’s site settings to block or remove cookies for this site in each browser profile you use. Clearing cookies may sign you out."
+    },
+    {
+      "id": "questions",
+      "title": "Ask about site storage",
+      "body": "If you have a question about a cookie, use the [contact form](/contact/) and include its name and the page where you saw it. Do not send the cookie value."
+    },
+    {
+      "id": "operator",
+      "title": "Who runs this site",
+      "body": "AI Report to Slides is an independent site run by its owner and is not affiliated with the brands it names."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Cookie Policy",
+    "url": "https://site.example/cookies/"
+  }
+}
