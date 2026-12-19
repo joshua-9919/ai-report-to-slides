@@ -47,6 +47,7 @@
 }
 
 html body,body .ss-header{font-family:'Public Sans Variable',sans-serif}
+.skip{margin-left:max(var(--ss-gutter), (100% - var(--ss-feature))/2)}
 .skip:not(:focus){position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
 .skip:focus{display:block;padding:12px;background:white}
 .ss-brand,.between{display:flex;align-items:center;gap:10px;font-weight:700}
