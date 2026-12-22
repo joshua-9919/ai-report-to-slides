@@ -119,3 +119,14 @@ input,textarea,select{background:white;border:2px solid var(--line);padding:14px
 .pricing #comparison strong{display:block;font-size:20px;margin-bottom:10px}
 
 .ss-footer-columns > .ss-brand {align-items:flex-start;white-space:normal;justify-self:start}
+.entry,.slideStrip{display:grid;gap:8px;grid-template-columns:minmax(0,1fr)}
+.dropReport{padding:18px;border:2px dashed var(--accent);border-radius:12px;background:#effbf9;color:var(--accent);cursor:pointer}
+.dropReport:hover,.dropReport:focus-visible{background:#ccf6ef}
+.entry label{font-weight:650}
+.entry textarea{min-height:70px;height:80px}
+.slideCard{background:white;border:1px solid #aacdc9;padding:16px;max-height:14rem;overflow:auto;white-space:pre-wrap;overflow-wrap:anywhere;color:#163532}
+.slideCard b{display:block;color:#005b55;padding-bottom:8px}
+.slideRow,.headRow{display:flex;font-size:14px}
+.headRow{background:#005b55;color:white;font-weight:650}
+.slideRow:nth-child(odd){background:#effbf9}
+.slideCard span{flex:1;min-width:4ch;padding:4px}

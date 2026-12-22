@@ -78,10 +78,17 @@ export function layout(rows:Row[]){
  }
  for(const row of rows){if(row.header||group[0]?.cells.length!==row.cells.length)flush();group.push(row)}flush();return pages;
 }
+export class ReportError extends Error {}
+export function validateRows(rows:Row[]){
+ const cells=rows.flatMap(r=>r.cells);
+ if(rows.length>500||cells.length>3000||rows.some(r=>r.cells.length>64)||cells.reduce((n,c)=>n+c.value.length,0)>80000)throw new ReportError('Limit: 500 rows, 64 columns, 3,000 cells and 80,000 characters.');
+ if(!cells.some(c=>c.value.trim()))throw new ReportError('No report values found.');
+ if(cells.some(c=>/[\x00-\x08\x0b\x0c\x0e-\x1f\ufffe\uffff]/.test(c.value)))throw new ReportError('Use plain report text.');
+}
 export async function makeDeck(rows:Row[],title:string,onProgress:(n:number)=>void){
- const {default:Pptx}=await import('pptxgenjs');
+ const {default:Pptx}=await import('pptxgenjs').catch(()=>{throw new ReportError('PowerPoint generator could not load. Check your connection and retry.')});
  const ppt=new Pptx();ppt.layout='LAYOUT_WIDE';ppt.author='AI Report to Slides';ppt.title=title;
- const pages=layout(rows);
+ const pages=layout(rows);if(pages.length>150)throw new ReportError('Report exceeds the 150-slide limit.');
  for(const [i,p] of pages.entries()){
    const slide=ppt.addSlide();slide.background={color:'DBF7F2'};
    slide.addText(title,{x:.6,y:.26,w:11,h:.78,fontSize:30,bold:true,color:'092F32',fit:'shrink',margin:0});

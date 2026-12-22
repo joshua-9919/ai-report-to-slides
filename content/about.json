@@ -8,7 +8,7 @@
     {
       "id": "method",
       "title": "How the draft follows your report",
-      "body": "The [report converter](/) uses rules in your browser to recognize rows and columns. Each value points back to its position in the pasted text. You can check a figure in context before exporting editable PowerPoint tables. Read the [privacy policy](/privacy/) for details."
+      "body": "The [report converter](/) uses rules in your browser to recognize rows and columns. Each value points back to its position in the source report. You can check a figure in context before exporting editable PowerPoint tables. Read the [privacy policy](/privacy/) for details."
     },
     {
       "id": "scope",

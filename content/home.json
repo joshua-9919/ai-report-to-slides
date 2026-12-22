@@ -11,12 +11,12 @@
       "body": "Start with the figures you want to present. The converter arranges your report into slides without guessing why a metric changed.",
       "steps": [
         {
-          "title": "Paste the report with its headings",
+          "title": "Upload a report or paste it with headings",
           "body": "Replace the sample with a weekly update or rows copied from a spreadsheet. Keep the column names so you can tell This week from Last week. Use tabs between cells, or commas with quotes around values that contain commas. Keep written observations on their own lines."
         },
         {
           "title": "Check each figure against its source",
-          "body": "Choose Prepare review and select a cell. The highlight shows exactly where that value appeared, even if the same figure occurs twice. Compare edits and cleared cells with the original, mark the rows you have reviewed and give the deck a title that includes the reporting dates."
+          "body": "After generation, select a cell. The highlight shows exactly where that value appeared, even if the same figure occurs twice. Compare edits and cleared cells with the original, mark the rows you have reviewed and give the deck a title that includes the reporting dates."
         },
         {
           "title": "Download an editable PowerPoint",
@@ -27,7 +27,7 @@
     {
       "id": "example",
       "title": "Check a sample rate",
-      "body": "In the sample report, CTR is listed as 2.50%. Select the rate in the second row to see the original text highlighted alongside your draft.",
+      "body": "Paste the two example rows shown in the text box and choose Generate PPT. CTR is listed as 2.50%. Select the rate in the second row to see the original text highlighted alongside your draft.",
       "items": [
         {
           "title": "Keep the reported precision",
@@ -61,7 +61,7 @@
     {
       "id": "start",
       "title": "Build your report deck",
-      "body": "[Prepare review](/#maker)"
+      "body": "[Generate PPT](/#maker)"
     }
   ],
   "faq": [

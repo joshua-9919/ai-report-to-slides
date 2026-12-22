@@ -13,7 +13,7 @@
     {
       "id": "processors",
       "title": "Processors",
-      "body": "Your browser handles slide creation. The site operator receives support requests through the contact form. Where applicable, the sign-in provider processes the account email and the hosted payment provider processes payment details. The live site counts page views and clicks in aggregate, without cookies, storage on your device or visitor or session identifiers. Counts are not linked to one another or to you. Browsers sending Do Not Track or Global Privacy Control are excluded."
+      "body": "Your browser reads local files and builds slides in memory. We do not upload, log or save filenames, reports or links. For a public link your browser requests the file directly from raw.githubusercontent.com without cookies or a referrer. GitHub receives the file path and your IP address. Choose a local file instead for private reports. The site operator receives support requests through the contact form. Where applicable, the sign-in provider processes the account email and the hosted payment provider processes payment details. The live site counts page views and clicks in aggregate, without cookies, storage on your device or visitor or session identifiers. Counts are not linked to one another or to you. Browsers sending Do Not Track or Global Privacy Control are excluded."
     },
     {
       "id": "retention",
