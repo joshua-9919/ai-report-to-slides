@@ -6,345 +6,307 @@
   "language": "en",
   "locales": [],
   "routes": [
-  {
-    "path": "/",
-    "contentKey": "home",
-    "title": "Free AI Presentation Maker for Reports | AI Report to Slides",
-    "description": "Use this free AI presentation maker to turn a weekly KPI report into an editable PowerPoint deck. Check figures against your source before downloading.",
-    "index": true,
-    "canonical": "/",
-    "navLabel": "Build slides",
-    "role": "home",
-    "routeArchetype": "home_tool",
-    "indexPolicy": "index",
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": null,
-    "coverageMode": "direct_screen",
-    "representativeScreenId": null,
-    "designIrHash": null,
-    "requiredStates": [
-      "empty",
-      "selected_or_uploaded",
-      "processing",
-      "success",
-      "validation_error",
-      "runtime_error",
-      "reset"
-    ],
-    "requiredActions": [
-      "select_or_upload",
-      "preview_source",
-      "start_or_confirm_processing",
-      "preview_result",
-      "download",
-      "replace_or_reset"
-    ],
-    "copyContractRef": "copy:8ca4b616b4ef5b31e2b1a644495de403faa38e19857358b9e9facefbb2fd31e8",
-    "verdict": "not_applicable",
-    "publicExposure": true,
-    "lastModified": "2026-12-19"
-  },
-  {
-    "path": "/pricing/",
-    "contentKey": "pricing",
-    "title": "AI Report to Slides Pricing",
-    "description": "Choose a plan for an occasional report, a recurring deck for one brand, or weekly delivery across several clients.",
-    "index": true,
-    "canonical": "/pricing/",
-    "navLabel": "Pricing",
-    "role": "pricing",
-    "routeArchetype": "pricing",
-    "indexPolicy": "index",
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/pricing/",
-    "coverageMode": "direct_screen",
-    "representativeScreenId": null,
-    "designIrHash": "3fb4e0878ea864a8f42f1dacaa8609b7fb430af30e429fa6623165e0f083a507",
-    "requiredStates": [
-      "plans_ready",
-      "checkout_unavailable_or_removed"
-    ],
-    "requiredActions": [
-      "inspect_plan_limits",
-      "select_plan_or_contact"
-    ],
-    "copyContractRef": "copy:623a60b365abeb16247473e07071bebd5c0d7daf74fdad16cc4d7d4aae3d005b",
-    "verdict": "not_applicable",
-    "publicExposure": true,
-    "lastModified": "2026-12-19"
-  },
-  {
-    "path": "/about/",
-    "contentKey": "about",
-    "title": "About AI Report to Slides",
-    "description": "Who runs AI Report to Slides, how it prepares decks from existing weekly reports, and what it leaves to you.",
-    "index": false,
-    "canonical": "/about/",
-    "navLabel": "About",
-    "role": "about",
-    "routeArchetype": "article_guide",
-    "indexPolicy": "noindex",
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/about/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "b2da82c9accde2d99e8b1650524b5550ed06caa3d49965e45c7ac8681e9811fd",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_context",
-      "follow_contextual_cta"
-    ],
-    "copyContractRef": "copy:151c49ab48fdc0ca61b3f7d916ae8c6a94d56d29833be0ff22b7339769f5c7da",
-    "verdict": "not_applicable",
-    "publicExposure": true,
-    "lastModified": "2026-12-19"
-  },
-  {
-    "path": "/privacy/",
-    "contentKey": "privacy",
-    "title": "AI Report to Slides Privacy Policy",
-    "description": "See how reports stay in your browser and how account and payment information is handled.",
-    "index": false,
-    "canonical": "/privacy/",
-    "navLabel": "Privacy",
-    "role": "legal",
-    "routeArchetype": "legal",
-    "indexPolicy": "noindex",
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/privacy/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "11bacd62681e487d878ff47a96d5108fc8ff5c7dc36c8d1afb2d69455a2f97c3",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:36152785046ec5a3da90a1439a275722d19a6b9065e702342c5fa3b56a8da525",
-    "verdict": "not_applicable",
-    "publicExposure": true,
-    "lastModified": "2026-12-19"
-  },
-  {
-    "path": "/terms/",
-    "contentKey": "terms",
-    "title": "AI Report to Slides Terms of Use",
-    "description": "Read the conditions for converting reports, purchasing a subscription, and using your exported decks.",
-    "index": false,
-    "canonical": "/terms/",
-    "navLabel": "Terms",
-    "role": "legal",
-    "routeArchetype": "legal",
-    "indexPolicy": "noindex",
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/terms/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "4b45c7008dc7bdd58f299b20566aa797fd541e576dca2239cd0184b4f9df7462",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:c02f8f8ae71b357f00f50191f8be0bcb67ec9d21f9caf6c1f5eedb132d53a7bb",
-    "verdict": "not_applicable",
-    "publicExposure": true,
-    "lastModified": "2026-12-19"
-  },
-  {
-    "path": "/contact/",
-    "contentKey": "contact",
-    "title": "Contact AI Report to Slides",
-    "description": "Use the contact form for a report conversion issue, feature request, billing question, or privacy request.",
-    "index": false,
-    "canonical": "/contact/",
-    "navLabel": "Contact AI Report to Slides",
-    "routeArchetype": "article_guide",
-    "indexPolicy": "noindex",
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/contact/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "2b6986237a6185da2de0ec2a4eaa58ed8ae60e91be18d8accf29b0d0fd5efe11",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_context",
-      "follow_contextual_cta"
-    ],
-    "copyContractRef": "copy:ae6153fdc3a9c106db0df7904495ec8210352a34fbcdce8b8fba24fa9dfc0b03",
-    "verdict": "not_applicable",
-    "publicExposure": true,
-    "lastModified": "2026-12-19"
-  },
-  {
-    "path": "/cookies/",
-    "contentKey": "cookies",
-    "title": "Cookie Policy | AI Report to Slides",
-    "description": "Understand how browser settings affect cookies and where to find information about the reports you paste.",
-    "index": false,
-    "canonical": "/https://site.example/cookies/",
-    "navLabel": "Cookie Policy | AI Report to Slides",
-    "routeArchetype": "legal",
-    "indexPolicy": "noindex",
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/cookies/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "e25900d14e645055cf942e23f27e18115972012067fd158076f4fed4edde8f05",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:ac86402a8c8791ac6a54ace64e0855ebadb555ca60e2e5878fed7187c95e5103",
-    "verdict": "not_applicable",
-    "publicExposure": true,
-    "lastModified": "2026-12-19"
-  },
-  {
-    "path": "/refund/",
-    "contentKey": "refund",
-    "title": "Refund Policy | AI Report to Slides",
-    "description": "Find out when a charge is refundable, how to stop renewal, and what to include in a billing request.",
-    "index": false,
-    "canonical": "/https://site.example/refund/",
-    "navLabel": "Refund Policy | AI Report to Slides",
-    "routeArchetype": "legal",
-    "indexPolicy": "noindex",
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/refund/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "6abba048b2c74a36be5c6d28bc2131aa0a5250359d5495b923de57695ccfc020",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:190acc22e1747bf4239340e1e97b84099f6e37342e6488c5c5fe1fe4b77b75ce",
-    "verdict": "not_applicable",
-    "publicExposure": true,
-    "lastModified": "2026-12-19"
-  }
-],
+    {
+      "path": "/",
+      "contentKey": "home",
+      "title": "Free AI Presentation Maker for Reports | AI Report to Slides",
+      "description": "Use this free AI presentation maker to turn a weekly KPI report into an editable PowerPoint deck. Check figures against your source before downloading.",
+      "index": true,
+      "canonical": "/",
+      "navLabel": "Build slides",
+      "role": "home",
+      "routeArchetype": "home_tool",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": null,
+      "coverageMode": "direct_screen",
+      "representativeScreenId": null,
+      "designIrHash": null,
+      "requiredStates": [
+        "empty",
+        "selected_or_uploaded",
+        "processing",
+        "success",
+        "validation_error",
+        "runtime_error",
+        "reset"
+      ],
+      "requiredActions": [
+        "select_or_upload",
+        "preview_source",
+        "start_or_confirm_processing",
+        "preview_result",
+        "download",
+        "replace_or_reset"
+      ],
+      "copyContractRef": "copy:8ca4b616b4ef5b31e2b1a644495de403faa38e19857358b9e9facefbb2fd31e8",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-19"
+    },
+    {
+      "path": "/pricing/",
+      "contentKey": "pricing",
+      "title": "AI Report to Slides Pricing",
+      "description": "Choose a plan for an occasional report, a recurring deck for one brand, or weekly delivery across several clients.",
+      "index": true,
+      "canonical": "/pricing/",
+      "navLabel": "Pricing",
+      "role": "pricing",
+      "routeArchetype": "pricing",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/pricing/",
+      "coverageMode": "direct_screen",
+      "representativeScreenId": null,
+      "designIrHash": "3fb4e0878ea864a8f42f1dacaa8609b7fb430af30e429fa6623165e0f083a507",
+      "requiredStates": [
+        "plans_ready",
+        "checkout_unavailable_or_removed"
+      ],
+      "requiredActions": [
+        "inspect_plan_limits",
+        "select_plan_or_contact"
+      ],
+      "copyContractRef": "copy:623a60b365abeb16247473e07071bebd5c0d7daf74fdad16cc4d7d4aae3d005b",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-19"
+    },
+    {
+      "path": "/about/",
+      "contentKey": "about",
+      "title": "About AI Report to Slides",
+      "description": "Who runs AI Report to Slides, how it prepares decks from existing weekly reports, and what it leaves to you.",
+      "index": false,
+      "canonical": "/about/",
+      "navLabel": "About",
+      "role": "about",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "noindex",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/about/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "b2da82c9accde2d99e8b1650524b5550ed06caa3d49965e45c7ac8681e9811fd",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:151c49ab48fdc0ca61b3f7d916ae8c6a94d56d29833be0ff22b7339769f5c7da",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-19"
+    },
+    {
+      "path": "/privacy/",
+      "contentKey": "privacy",
+      "title": "AI Report to Slides Privacy Policy",
+      "description": "See how reports stay in your browser and how account and payment information is handled.",
+      "index": false,
+      "canonical": "/privacy/",
+      "navLabel": "Privacy",
+      "role": "legal",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/privacy/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "11bacd62681e487d878ff47a96d5108fc8ff5c7dc36c8d1afb2d69455a2f97c3",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:36152785046ec5a3da90a1439a275722d19a6b9065e702342c5fa3b56a8da525",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-19"
+    },
+    {
+      "path": "/terms/",
+      "contentKey": "terms",
+      "title": "AI Report to Slides Terms of Use",
+      "description": "Read the conditions for converting reports, purchasing a subscription, and using your exported decks.",
+      "index": false,
+      "canonical": "/terms/",
+      "navLabel": "Terms",
+      "role": "legal",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/terms/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "4b45c7008dc7bdd58f299b20566aa797fd541e576dca2239cd0184b4f9df7462",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:c02f8f8ae71b357f00f50191f8be0bcb67ec9d21f9caf6c1f5eedb132d53a7bb",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-19"
+    },
+    {
+      "path": "/contact/",
+      "contentKey": "contact",
+      "title": "Contact AI Report to Slides",
+      "description": "Use the contact form for a report conversion issue, feature request, billing question, or privacy request.",
+      "index": false,
+      "canonical": "/contact/",
+      "navLabel": "Contact AI Report to Slides",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "noindex",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/contact/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "2b6986237a6185da2de0ec2a4eaa58ed8ae60e91be18d8accf29b0d0fd5efe11",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:ae6153fdc3a9c106db0df7904495ec8210352a34fbcdce8b8fba24fa9dfc0b03",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-19"
+    },
+    {
+      "path": "/cookies/",
+      "contentKey": "cookies",
+      "title": "Cookie Policy | AI Report to Slides",
+      "description": "Understand how browser settings affect cookies and where to find information about the reports you paste.",
+      "index": false,
+      "canonical": "/https://site.example/cookies/",
+      "navLabel": "Cookie Policy | AI Report to Slides",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/cookies/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "e25900d14e645055cf942e23f27e18115972012067fd158076f4fed4edde8f05",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:ac86402a8c8791ac6a54ace64e0855ebadb555ca60e2e5878fed7187c95e5103",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-19"
+    },
+    {
+      "path": "/refund/",
+      "contentKey": "refund",
+      "title": "Refund Policy | AI Report to Slides",
+      "description": "Find out when a charge is refundable, how to stop renewal, and what to include in a billing request.",
+      "index": false,
+      "canonical": "/https://site.example/refund/",
+      "navLabel": "Refund Policy | AI Report to Slides",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/refund/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "6abba048b2c74a36be5c6d28bc2131aa0a5250359d5495b923de57695ccfc020",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:190acc22e1747bf4239340e1e97b84099f6e37342e6488c5c5fe1fe4b77b75ce",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-19"
+    }
+  ],
   "nav": [
-  {
-    "label": "Build slides",
-    "href": "/"
-  },
-  {
-    "label": "Pricing",
-    "href": "/pricing/"
-  }
-],
+    {
+      "label": "Build slides",
+      "href": "/"
+    },
+    {
+      "label": "Pricing",
+      "href": "/pricing/"
+    }
+  ],
   "navGroups": [],
   "navMore": [],
   "design": {
-  "background": "#83e5d8",
-  "surface": "#ffffff",
-  "text": "#092f32",
-  "accent": "#005b55",
-  "font": "system-ui, sans-serif"
-},
-  "visual": {
-  "navigationModel": "",
-  "heroComposition": "",
-  "dataDisplay": "",
-  "sectionSequence": [
-    "tool"
-  ],
-  "density": "comfortable",
-  "motion": "subtle",
-  "motionMotifs": [],
-  "typeScale": 1.3,
-  "headingWeight": 700,
-  "headingCase": "none",
-  "contentMeasure": 80,
-  "maxWidth": 1200,
-  "colors": {
     "background": "#83e5d8",
     "surface": "#ffffff",
     "text": "#092f32",
     "accent": "#005b55",
-    "secondary": "#ffdf72",
-    "gradient": {
-      "angle": 165,
-      "from": "#73d4c8",
-      "to": "#5cbcb1"
+    "font": "system-ui, sans-serif"
+  },
+  "visual": {
+    "navigationModel": "",
+    "heroComposition": "",
+    "dataDisplay": "",
+    "sectionSequence": [
+      "tool"
+    ],
+    "density": "comfortable",
+    "motion": "subtle",
+    "motionMotifs": [],
+    "typeScale": 1.3,
+    "headingWeight": 700,
+    "headingCase": "none",
+    "contentMeasure": 80,
+    "maxWidth": 1200,
+    "colors": {
+      "background": "#83e5d8",
+      "surface": "#ffffff",
+      "text": "#092f32",
+      "accent": "#005b55",
+      "secondary": "#ffdf72",
+      "gradient": {
+        "angle": 165,
+        "from": "#73d4c8",
+        "to": "#5cbcb1"
+      },
+      "font": "'Public Sans', sans-serif",
+      "headingFont": "'Barlow Condensed', sans-serif"
     },
-    "font": "'Public Sans', sans-serif",
-    "headingFont": "'Barlow Condensed', sans-serif"
-  },
-  "variantDefaults": {},
-  "aestheticDirection": "",
-  "customDialect": {
-    "space": {
-      "related": 1,
-      "group": 1,
-      "section": 1
+    "variantDefaults": {},
+    "aestheticDirection": "",
+    "customDialect": {
+      "space": {
+        "related": 1,
+        "group": 1,
+        "section": 1
+      },
+      "headingTracking": "-0.02em",
+      "textureOpacity": 0
     },
-    "headingTracking": "-0.02em",
-    "textureOpacity": 0
+    "firstScreenBrief": "",
+    "brandVoice": {
+      "headline": "Which week did that figure come from?",
+      "lede": "Trace a slide value back to your report before downloading the editable PowerPoint."
+    },
+    "signatureObject": "",
+    "subjectInventory": []
   },
-  "firstScreenBrief": "",
-  "brandVoice": {
-    "headline": "Which week did that figure come from?",
-    "lede": "Trace a slide value back to your report before downloading the editable PowerPoint."
-  },
-  "signatureObject": "",
-  "subjectInventory": []
-},
   "composition": {
-  "root": {
-    "type": "shell",
-    "children": [
-      {
-        "type": "nav"
-      },
-      {
-        "type": "hero"
-      },
-      {
-        "type": "tool",
-        "variant": "双端青块联动同一源格",
-        "capability": "deck"
-      },
-      {
-        "type": "steps",
-        "source": "workflow"
-      },
-      {
-        "type": "prose",
-        "source": "example"
-      },
-      {
-        "type": "prose",
-        "source": "limits"
-      },
-      {
-        "type": "actions",
-        "source": "start"
-      },
-      {
-        "type": "footer"
-      }
-    ]
-  }
-},
-  "routeCompositions": {
-  "/pricing/": {
     "root": {
       "type": "shell",
       "children": [
@@ -355,77 +317,25 @@
           "type": "hero"
         },
         {
-          "type": "cards",
-          "source": "plans"
+          "type": "tool",
+          "variant": "双端青块联动同一源格",
+          "capability": "deck"
         },
         {
-          "type": "table",
-          "source": "comparison",
-          "mobilePresentation": "cards"
-        },
-        {
-          "type": "faq",
-          "source": "faq"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/about/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero"
+          "type": "steps",
+          "source": "workflow"
         },
         {
           "type": "prose",
-          "source": "method"
-        },
-        {
-          "type": "media",
-          "source": "method"
+          "source": "example"
         },
         {
           "type": "prose",
-          "source": "scope"
-        },
-        {
-          "type": "prose",
-          "source": "owner"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/contact/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero"
+          "source": "limits"
         },
         {
           "type": "actions",
-          "variant": "真实联系表单及发送反馈"
-        },
-        {
-          "type": "prose",
-          "source": "conversion"
-        },
-        {
-          "type": "prose",
-          "source": "other"
+          "source": "start"
         },
         {
           "type": "footer"
@@ -433,352 +343,463 @@
       ]
     }
   },
-  "/privacy/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero"
-        },
-        {
-          "type": "prose",
-          "source": "reports"
-        },
-        {
-          "type": "prose",
-          "source": "accounts"
-        },
-        {
-          "type": "prose",
-          "source": "rights"
-        },
-        {
-          "type": "footer"
-        }
-      ]
+  "routeCompositions": {
+    "/pricing/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero"
+          },
+          {
+            "type": "cards",
+            "source": "plans"
+          },
+          {
+            "type": "table",
+            "source": "comparison",
+            "mobilePresentation": "cards"
+          },
+          {
+            "type": "faq",
+            "source": "faq"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/about/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero"
+          },
+          {
+            "type": "prose",
+            "source": "method"
+          },
+          {
+            "type": "media",
+            "source": "method"
+          },
+          {
+            "type": "prose",
+            "source": "scope"
+          },
+          {
+            "type": "prose",
+            "source": "owner"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/contact/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero"
+          },
+          {
+            "type": "actions",
+            "variant": "真实联系表单及发送反馈"
+          },
+          {
+            "type": "prose",
+            "source": "conversion"
+          },
+          {
+            "type": "prose",
+            "source": "other"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/privacy/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero"
+          },
+          {
+            "type": "prose",
+            "source": "reports"
+          },
+          {
+            "type": "prose",
+            "source": "accounts"
+          },
+          {
+            "type": "prose",
+            "source": "rights"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/terms/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero"
+          },
+          {
+            "type": "prose",
+            "source": "use"
+          },
+          {
+            "type": "prose",
+            "source": "payments"
+          },
+          {
+            "type": "prose",
+            "source": "responsibility"
+          },
+          {
+            "type": "prose",
+            "source": "independence"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/cookies/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero"
+          },
+          {
+            "type": "prose",
+            "source": "browser-settings"
+          },
+          {
+            "type": "prose",
+            "source": "questions"
+          },
+          {
+            "type": "prose",
+            "source": "operator"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/refund/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero"
+          },
+          {
+            "type": "prose",
+            "source": "request"
+          },
+          {
+            "type": "prose",
+            "source": "deck-issues"
+          },
+          {
+            "type": "prose",
+            "source": "before-paying"
+          },
+          {
+            "type": "prose",
+            "source": "operator"
+          },
+          {
+            "type": "prose",
+            "source": "cancellation"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
     }
   },
-  "/terms/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero"
-        },
-        {
-          "type": "prose",
-          "source": "use"
-        },
-        {
-          "type": "prose",
-          "source": "payments"
-        },
-        {
-          "type": "prose",
-          "source": "responsibility"
-        },
-        {
-          "type": "prose",
-          "source": "independence"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/cookies/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero"
-        },
-        {
-          "type": "prose",
-          "source": "browser-settings"
-        },
-        {
-          "type": "prose",
-          "source": "questions"
-        },
-        {
-          "type": "prose",
-          "source": "operator"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/refund/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero"
-        },
-        {
-          "type": "prose",
-          "source": "request"
-        },
-        {
-          "type": "prose",
-          "source": "deck-issues"
-        },
-        {
-          "type": "prose",
-          "source": "before-paying"
-        },
-        {
-          "type": "prose",
-          "source": "operator"
-        },
-        {
-          "type": "prose",
-          "source": "cancellation"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  }
-},
   "capabilities": [],
   "toolSpecs": [
-  {
-    "id": "deck",
-    "title": "Build slides",
-    "jtbd": "Turn pasted weekly report text or KPI rows into an editable PowerPoint deck with native text and tables after source-linked value review and on-screen edits.",
-    "inputs": [
-      {
-        "id": "report",
-        "kind": "text",
-        "label": "Paste your weekly report or KPI rows",
-        "required": true,
-        "multiline": true,
-        "typical": {
+    {
+      "id": "deck",
+      "title": "Build slides",
+      "jtbd": "Turn pasted weekly report text or KPI rows into an editable PowerPoint deck with native text and tables after source-linked value review and on-screen edits.",
+      "inputs": [
+        {
+          "id": "report",
           "kind": "text",
-          "profile": "Weekly client update with 20–100 tab-separated KPI rows and short paragraphs, 2–15 KB"
+          "label": "Paste your weekly report or KPI rows",
+          "required": true,
+          "multiline": true,
+          "typical": {
+            "kind": "text",
+            "profile": "Weekly client update with 20–100 tab-separated KPI rows and short paragraphs, 2–15 KB"
+          }
         }
-      }
-    ],
-    "output": {
-      "label": "Editable PowerPoint",
-      "description": "Review native text and table cells against source ranges, edit and download a .pptx locally. Show progress during large reports and packaging. Use #r2c2 for row 2 column 2 draft input and #original fo"
-    },
-    "acceptance": [
-      {
-        "id": "rates",
-        "given": {
-          "report": "Metric\tRate\nCTR\t2.50%"
-        },
-        "expect": [
-          {
-            "kind": "contains",
-            "value": "2.50%"
-          }
-        ]
+      ],
+      "output": {
+        "label": "Editable PowerPoint",
+        "description": "Review native text and table cells against source ranges, edit and download a .pptx locally. Show progress during large reports and packaging. Use #r2c2 for row 2 column 2 draft input and #original fo"
       },
-      {
-        "id": "quoted",
-        "given": {
-          "report": "Metric,Value\nSpend,\"$4,120\""
+      "acceptance": [
+        {
+          "id": "rates",
+          "given": {
+            "report": "Metric\tRate\nCTR\t2.50%"
+          },
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "2.50%"
+            }
+          ]
         },
-        "expect": [
-          {
-            "kind": "contains",
-            "value": "$4,120"
-          }
-        ]
-      },
-      {
-        "id": "revision",
-        "given": {
-          "report": "Metric\tRate\nCTR\t2.50%"
+        {
+          "id": "quoted",
+          "given": {
+            "report": "Metric,Value\nSpend,\"$4,120\""
+          },
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "$4,120"
+            }
+          ]
         },
-        "expect": [],
-        "actions": [
-          {
-            "do": "click",
-            "target": "@primary"
+        {
+          "id": "revision",
+          "given": {
+            "report": "Metric\tRate\nCTR\t2.50%"
           },
-          {
-            "do": "type",
-            "target": "#r2c2",
-            "text": "2.60%"
-          },
-          {
-            "do": "assert-text",
-            "target": "#original",
-            "contains": "2.50%"
-          },
-          {
-            "do": "assert-text",
-            "target": "[data-tool-output]",
-            "contains": "Changed"
-          },
-          {
-            "do": "click",
-            "target": "Download editable PowerPoint"
-          }
-        ]
-      }
+          "expect": [],
+          "actions": [
+            {
+              "do": "click",
+              "target": "@primary"
+            },
+            {
+              "do": "type",
+              "target": "#r2c2",
+              "text": "2.60%"
+            },
+            {
+              "do": "assert-text",
+              "target": "#original",
+              "contains": "2.50%"
+            },
+            {
+              "do": "assert-text",
+              "target": "[data-tool-output]",
+              "contains": "Changed"
+            },
+            {
+              "do": "click",
+              "target": "Download editable PowerPoint"
+            }
+          ]
+        }
+      ],
+      "execution": "client",
+      "privacy": "in-browser",
+      "privacyNote": "Reports stay in this browser. PptxGenJS is bundled by this site."
+    }
+  ],
+  "runtimeRequirements": {
+    "requiresCapability": true,
+    "requiredCapabilityOperations": [],
+    "toolPromises": [
+      "Turn pasted weekly report text or KPI rows into an editable PowerPoint deck with native text and tables after source-linked value review and on-screen edits."
     ],
-    "execution": "client",
-    "privacy": "in-browser",
-    "privacyNote": "Reports stay in this browser. PptxGenJS is bundled by this site."
-  }
-],
-  "runtimeRequirements": {"requiresCapability":true,"requiredCapabilityOperations":[],"toolPromises":["Turn pasted weekly report text or KPI rows into an editable PowerPoint deck with native text and tables after source-linked value review and on-screen edits."],"requiresAuth":true,"requiresBilling":false},
+    "requiresAuth": true,
+    "requiresBilling": false
+  },
   "publicSalesAllowed": false,
-  "freeFirstLaunch": {"reason":"no_domain","deferred":["own_domain","google_sign_in","payment_platform"]},
-  "runtimePrivacy": {"analytics":"aggregate","requiresConsent":false},
+  "runtimePrivacy": {
+    "analytics": "aggregate",
+    "requiresConsent": false
+  },
   "demandSelectionHash": "5fc533ada4b1f9af609b2710de6046bad8438465f5d0ff8f95aa2649a75553ea",
   "assetPlan": [
-  {
-    "path": "/images/entities/exports-per-month.svg",
-    "subject": "Exports per month",
-    "purpose": "",
-    "alt": "Exports per month",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "Exports per month",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/reports-per-batch.svg",
-    "subject": "Reports per batch",
-    "purpose": "",
-    "alt": "Reports per batch",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "Reports per batch",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/rows-per-report.svg",
-    "subject": "Rows per report",
-    "purpose": "",
-    "alt": "Rows per report",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "Rows per report",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/saved-brand-layouts-on-this-device.svg",
-    "subject": "Saved brand layouts on this device",
-    "purpose": "",
-    "alt": "Saved brand layouts on this device",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "Saved brand layouts on this device",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  }
-],
+    {
+      "path": "/images/entities/exports-per-month.svg",
+      "subject": "Exports per month",
+      "purpose": "",
+      "alt": "Exports per month",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "Exports per month",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/reports-per-batch.svg",
+      "subject": "Reports per batch",
+      "purpose": "",
+      "alt": "Reports per batch",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "Reports per batch",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/rows-per-report.svg",
+      "subject": "Rows per report",
+      "purpose": "",
+      "alt": "Rows per report",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "Rows per report",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/saved-brand-layouts-on-this-device.svg",
+      "subject": "Saved brand layouts on this device",
+      "purpose": "",
+      "alt": "Saved brand layouts on this device",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "Saved brand layouts on this device",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    }
+  ],
   "recipeCss": ":root{--background:#83E5D8;--surface:#FFFFFF;--surface-alt:#DBF7F2;--text:#092F32;--accent:#005B55;--on-accent:#FFFFFF;--line:#42736E;--radius:8px}body,.ss-header{background:var(--background);color:var(--text);font-family:'Public Sans',sans-serif}h1,h2,h3{font-family:'Barlow Condensed',sans-serif;font-weight:700;letter-spacing:-.02em}a{color:inherit}a:hover{text-decoration-thickness:3px}.ss-brand{font-weight:700;text-decoration:none}.ss-tool{background:white;border-radius:20px}.ss-primary{background:var(--accent);color:white;border-radius:8px;font-weight:700}.ss-primary:hover{background:#004440}.ss-primary:active{background:#092F32}.ss-primary[aria-disabled=true]{background:#A5D5CE;color:#163F40}.ss-primary[aria-disabled=true]:hover{background:#8BC8BD}.ss-primary[aria-disabled=true]:active{background:#72B6AD}textarea,input,select,.ss-secondary,.ss-drop{box-sizing:border-box;border:2px solid var(--line);border-radius:8px;background:white;color:var(--text);font:inherit}textarea::placeholder{color:#526967}:is(input,textarea,select,.ss-secondary,.ss-drop):hover{border-color:#092F32}.ss-secondary:hover,.ss-drop.drag-over,output{background:#DBF7F2}.ss-secondary:active{background:#83E5D8}body :is(button,input,textarea,select):disabled{background:#A5D5CE;color:#163F40}:focus-visible{outline:3px solid #092F32;outline-offset:3px}footer{background:#005B55;color:white}footer :focus-visible{outline-color:white}progress,input{accent-color:var(--accent)}td,output,input{font-variant-numeric:tabular-nums}mark{background:#FFDF72;color:var(--text)}[data-state=success] [data-tool-output]{animation:register .18s ease-out}@keyframes register{from{opacity:0;transform:translateY(4px)}}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}",
   "qualityContractVersion": "site-factory-v2.1@2.1.0",
   "runtimeCapabilityTruth": {
-  "executableCapabilityIds": [
-    "deck"
+    "executableCapabilityIds": [
+      "deck"
+    ],
+    "authE2E": false,
+    "billingE2E": false,
+    "backendMode": "WORKER_REQUIRED"
+  },
+  "fontLinks": [
+    "https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;700&display=swap",
+    "https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;700&display=swap"
   ],
-  "authE2E": false,
-  "billingE2E": false,
-  "backendMode": "WORKER_REQUIRED"
-},
-  "fontLinks": ["https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;700&display=swap","https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;700&display=swap"],
   "ogImage": null,
   "brandLogo": "/brand/logo.svg",
   "footerGroups": [
-  {
-    "title": "Slides",
-    "links": [
-      {
-        "label": "Build slides",
-        "href": "/"
-      },
-      {
-        "label": "Pricing",
-        "href": "/pricing/"
-      },
-      {
-        "label": "About",
-        "href": "/about/"
-      },
-      {
-        "label": "Contact",
-        "href": "/contact/"
-      }
-    ]
-  },
-  {
-    "title": "Policies",
-    "links": [
-      {
-        "label": "Privacy",
-        "href": "/privacy/"
-      },
-      {
-        "label": "Terms",
-        "href": "/terms/"
-      },
-      {
-        "label": "Cookies",
-        "href": "/cookies/"
-      },
-      {
-        "label": "Refund",
-        "href": "/refund/"
-      }
+    {
+      "title": "Slides",
+      "links": [
+        {
+          "label": "Build slides",
+          "href": "/"
+        },
+        {
+          "label": "Pricing",
+          "href": "/pricing/"
+        },
+        {
+          "label": "About",
+          "href": "/about/"
+        },
+        {
+          "label": "Contact",
+          "href": "/contact/"
+        }
+      ]
+    },
+    {
+      "title": "Policies",
+      "links": [
+        {
+          "label": "Privacy",
+          "href": "/privacy/"
+        },
+        {
+          "label": "Terms",
+          "href": "/terms/"
+        },
+        {
+          "label": "Cookies",
+          "href": "/cookies/"
+        },
+        {
+          "label": "Refund",
+          "href": "/refund/"
+        }
+      ]
+    }
+  ],
+  "footerNote": "AI Report to Slides is independent of Microsoft.",
+  "freeFirstLaunch": {
+    "reason": "no_domain",
+    "deferred": [
+      "own_domain",
+      "google_sign_in",
+      "payment_platform"
     ]
   }
-],
-  "footerNote": "AI Report to Slides is independent of Microsoft."
 }
